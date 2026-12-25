@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paid API Starter — Charge for your API or MCP tool</title><style>
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#eef2ff}
+.wrap{max-width:980px;margin:0 auto;padding:56px 22px 72px}
+.badge{display:inline-block;padding:6px 12px;border:1px solid #334155;border-radius:999px;color:#a5b4fc;font-size:13px}
+h1{font-size:52px;line-height:1.05;margin:22px 0 16px;letter-spacing:-.02em}
+.lead{font-size:20px;line-height:1.6;color:#cbd5e1;max-width:760px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 14px}
+.btn{background:#6366f1;color:white;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+.btn2{border:1px solid #475569;color:#e2e8f0;padding:14px 22px;border-radius:12px;text-decoration:none}
+.note{color:#94a3b8;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:42px 0}
+.card{background:#111827;border:1px solid #1f2937;border-radius:16px;padding:22px}
+.card h3{margin:0 0 10px}.card p{color:#cbd5e1;line-height:1.6;margin:0}
+code{background:#020617;border:1px solid #1e293b;border-radius:8px;padding:2px 6px;color:#a5f3fc}
+pre{background:#020617;border:1px solid #1e293b;border-radius:16px;padding:20px;overflow:auto;color:#dbeafe;line-height:1.6}
+.price{font-size:42px;font-weight:800}.muted{color:#94a3b8;line-height:1.6}
+footer{margin-top:48px;color:#64748b;font-size:13px;line-height:1.6}
+@media(max-width:640px){h1{font-size:38px}}
+</style></head><body><main class="wrap">
+<span class="badge">FastAPI · REST + MCP · Creem / Dodo ready</span>
+<h1>Charge for your API or MCP tool — even where Stripe doesn't work.</h1>
+<p class="lead">Paid API Starter is a production-minded FastAPI backend template with API keys, credit ledger, idempotent metering, rate limits, and payment webhooks already wired. You build the tool. It handles getting paid.</p>
+<div class="cta"><a class="btn" href="#pricing">Launch access opening soon — $79</a><a class="btn2" href="#how">See how it works</a></div>
+<p class="note">Launch price $79 · Regular $129 · Team $249 · One-time payment, use in your own and client projects. Template resale not permitted.</p>
+
+<section class="grid">
+<div class="card"><h3>🔑 API keys, done right</h3><p>Hashed storage, rotation and revocation, per-key scopes and quotas — no plaintext keys in your database.</p></div>
+<div class="card"><h3>🧾 Metering without double-charging</h3><p>Credit ledger with idempotency keys, so retries and webhook replays never bill a customer twice.</p></div>
+<div class="card"><h3>🌍 Payments beyond Stripe</h3><p>Creem and Dodo webhook flows for developers in regions Stripe doesn't serve, with signature verification and event de-duplication.</p></div>
+<div class="card"><h3>🛡️ Rate limits & abuse controls</h3><p>Redis-backed limits per key and per plan, plus a minimal admin view to inspect usage and balances.</p></div>
+<div class="card"><h3>🤖 REST + MCP example tool</h3><p>One example tool exposed both ways, ready to replace with your own logic in an afternoon.</p></div>
+<div class="card"><h3>🐳 Run it in 15 minutes</h3><p>Docker Compose, seeded demo data, tests on the billing-critical paths, and a step-by-step deployment guide.</p></div>
+</section>
+
+<section id="how"><h2>From clone to first charge</h2>
+<pre>docker compose up
+# create a key → call the example tool → credits deduct once
+curl -H "X-API-Key: $KEY" -H "Idempotency-Key: req_123" \
+  localhost:8000/v1/tools/echo -d '{"text":"hello"}'
+# connect Creem checkout → webhook tops up the buyer's balance</pre>
+<p class="muted">Built for indie developers shipping AI tools, data APIs, and MCP servers who would rather spend their week on the product than on billing plumbing.</p></section>
+
+<section id="pricing" class="grid">
+<div class="card"><h3>Launch</h3><div class="price">$79</div><p>Full template, REST + MCP example, Creem/Dodo webhooks, docs and updates for this major version.</p></div>
+<div class="card"><h3>Regular</h3><div class="price">$129</div><p>Same product after launch pricing ends. Buying early locks in the lower price.</p></div>
+<div class="card"><h3>Team</h3><div class="price">$249</div><p>For teams shipping multiple paid tools, with priority support on setup questions.</p></div>
+</section>
+
+<section><h2>FAQ</h2>
+<p class="muted"><strong>Is this a hosted service?</strong> No — it's code you own and run anywhere. No per-request fees from us.<br>
+<strong>What if it doesn't run for me?</strong> 7-day refund if we can't get it running in your environment.<br>
+<strong>Can I use it for client work?</strong> Yes. You just can't resell or redistribute the template itself.</p></section>
+
+<section><h2>Terms, privacy &amp; refunds</h2>
+<p class="muted"><strong>Product:</strong> Paid API Starter is a downloadable software template sold by KIMMOON. Launch access is in final preparation and checkout will open through Creem once merchant verification is complete; no payment is collected on this page.</p>
+<p class="muted"><strong>License:</strong> One-time payment. You may use the template in your own and client projects. Resale or redistribution of the template itself is not permitted.</p>
+<p class="muted"><strong>Refunds:</strong> 7-day refund if we cannot get the template running in your environment after reasonable support.</p>
+<p class="muted"><strong>Privacy:</strong> This static page sets no cookies and collects no personal data. Payments, when checkout opens, are processed by Creem under its privacy policy.</p>
+<p class="muted"><strong>Contact:</strong> <a href="https://github.com/Jin-Men" style="color:#a5b4fc">github.com/Jin-Men</a></p></section>
+<footer>© 2026 KIMMOON · Paid API Starter</footer>
+</main></body></html>
