@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paid API Starter — Charge for your API or MCP tool</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paid API Starter — Charge for your API tool</title><style>
 body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#eef2ff}
 .wrap{max-width:980px;margin:0 auto;padding:56px 22px 72px}
 .badge{display:inline-block;padding:6px 12px;border:1px solid #334155;border-radius:999px;color:#a5b4fc;font-size:13px}
@@ -17,8 +17,8 @@ pre{background:#020617;border:1px solid #1e293b;border-radius:16px;padding:20px;
 footer{margin-top:48px;color:#64748b;font-size:13px;line-height:1.6}
 @media(max-width:640px){h1{font-size:38px}}
 </style></head><body><main class="wrap">
-<span class="badge">FastAPI · REST + MCP · Creem / Dodo ready</span>
-<h1>Charge for your API or MCP tool — even where Stripe doesn't work.</h1>
+<span class="badge">FastAPI · REST · Creem / Dodo ready</span>
+<h1>Charge for your API tool — even where Stripe doesn't work.</h1>
 <p class="lead">Paid API Starter is a production-minded FastAPI backend template with API keys, credit ledger, idempotent metering, rate limits, and payment webhooks already wired. You build the tool. It handles getting paid.</p>
 <div class="cta"><a class="btn" href="#pricing">Launch access opening soon — $79</a><a class="btn2" href="#how">See how it works</a></div>
 <p class="note">Launch price $79 · Regular $129 · Team $249 · One-time payment, use in your own and client projects. Template resale not permitted.</p>
@@ -28,7 +28,7 @@ footer{margin-top:48px;color:#64748b;font-size:13px;line-height:1.6}
 <div class="card"><h3>🧾 Metering without double-charging</h3><p>Credit ledger with idempotency keys, so retries and webhook replays never bill a customer twice.</p></div>
 <div class="card"><h3>🌍 Payments beyond Stripe</h3><p>Creem and Dodo webhook flows for developers in regions Stripe doesn't serve, with signature verification and event de-duplication.</p></div>
 <div class="card"><h3>🛡️ Rate limits & abuse controls</h3><p>Redis-backed limits per key and per plan, plus a minimal admin view to inspect usage and balances.</p></div>
-<div class="card"><h3>🤖 REST + MCP example tool</h3><p>One example tool exposed both ways, ready to replace with your own logic in an afternoon.</p></div>
+<div class="card"><h3>🤖 REST example tool</h3><p>One metered example endpoint, ready to replace with your own logic in an afternoon. MCP adapter on the roadmap.</p></div>
 <div class="card"><h3>🐳 Run it in 15 minutes</h3><p>Docker Compose, seeded demo data, tests on the billing-critical paths, and a step-by-step deployment guide.</p></div>
 </section>
 
@@ -41,7 +41,7 @@ curl -H "X-API-Key: $KEY" -H "Idempotency-Key: req_123" \
 <p class="muted">Built for indie developers shipping AI tools, data APIs, and MCP servers who would rather spend their week on the product than on billing plumbing.</p></section>
 
 <section id="pricing" class="grid">
-<div class="card"><h3>Launch</h3><div class="price">$79</div><p>Full template, REST + MCP example, Creem/Dodo webhooks, docs and updates for this major version.</p></div>
+<div class="card"><h3>Launch</h3><div class="price">$79</div><p>Full template, REST example tool, Creem/Dodo webhooks, docs and updates for this major version.</p></div>
 <div class="card"><h3>Regular</h3><div class="price">$129</div><p>Same product after launch pricing ends. Buying early locks in the lower price.</p></div>
 <div class="card"><h3>Team</h3><div class="price">$249</div><p>For teams shipping multiple paid tools, with priority support on setup questions.</p></div>
 </section>
